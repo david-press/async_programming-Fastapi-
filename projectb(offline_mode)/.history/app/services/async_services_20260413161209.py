@@ -1,0 +1,13 @@
+async def fetch_all_data():
+
+    results = await asyncio.gather(
+        get_users(),
+        get_orders(),
+        get_countries()
+    )
+
+    return {
+        "users": results[0],
+        "orders": results[1],
+        "countries": results[2]
+    }

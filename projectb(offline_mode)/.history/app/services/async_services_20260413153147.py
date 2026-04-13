@@ -1,0 +1,16 @@
+import asyncio
+import httpx
+from fastapi import APIRouter
+
+router = APIRouter()
+
+
+@router.get("/mock/users")
+async def mock_users():
+    await asyncio.sleep(2)  # simulate delay
+    return {"users": ["David", "Angel"]}    
+
+@router.get("/mock/orders")
+async def mock_orders():
+    await asyncio.sleep(3)
+    return {"orders": [1, 2, 3]}

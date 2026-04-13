@@ -1,0 +1,16 @@
+import asyncio # this enables ascync concurreny handling
+
+async def fetch_weather():
+    await asyncio.sleep(2) #this simulate network delays
+    return {"weather":"Sunny"}
+
+async def fetch_news():
+    await asyncio.sleep(3)
+    return {"news":"its good in us"}
+
+async def fetch_market():
+    await asyncio.sleep(1)
+    return {"market":"bullish"}
+
+async def get_dashboard():
+    resu

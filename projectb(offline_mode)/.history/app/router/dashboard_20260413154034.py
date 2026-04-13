@@ -1,0 +1,18 @@
+from fastapi import APIRouter
+import time
+from app.s
+
+router = APIRouter(prefix="/api/v1/dashboard" , tags=["dashboards"])
+start = time.time()
+
+@router.get("/")
+async def get_dashboard():
+    """
+    Async endpoint:
+    -must use async def
+    -must await services
+    """
+
+    data = await fetch_all_data()
+    print("Execution time:" , time.time() - start)
+    return data

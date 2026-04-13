@@ -1,0 +1,5 @@
+import asyncio # this enables ascync concurreny handling
+
+async def fetch_weather():
+    await asyncio.sleep(2) #this simulate network delays
+    

@@ -1,0 +1,7 @@
+from fastapi import APIRouter
+from app.services.async_services import fetch_all_data
+
+router = APIRouter(prefix="/api/v1/dashboard" , tags=["dashboards"])
+
+@router.get("/")
+async def ge
